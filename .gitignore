@@ -1,0 +1,58 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+[Rr]esource[Cc]ache/
+[Ee]xpat/
+[Ww]ebGL/
+[Aa]sset[Ss]tore[Tt]ools/
+[Aa]uto[Cc]reated/
+
+# Unity meta (опционально — можно не игнорировать, если хотите коммитить .meta)
+# *.meta
+
+# Visual Studio / Rider
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Проект-специфичные
+.utmp/
+DrumsVR_BurstDebugInformation_DoNotShip/
+mono_crash.*
+*.stackdump
+
+# Кэш и временные файлы
+*.log
+*.tmp
+*.temp
+*.swp
+*~
+
+# Пакеты (если используете Package Manager — обычно манифесты коммитим)
+# Packages/
